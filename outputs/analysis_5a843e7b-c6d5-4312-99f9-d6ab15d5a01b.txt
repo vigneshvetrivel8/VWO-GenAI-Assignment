@@ -1,0 +1,30 @@
+Based on the Tesla Q2 2025 financial document analysis, here are the key risks facing the company:
+
+## Top 5 Risks for Tesla Investors
+
+### 1. **Operational Risk: Business Model Transition**
+- **Category**: Operational
+- **Evidence**: The document states Tesla is at a "critical inflection point, transitioning from a pure electric vehicle manufacturer to an AI and robotics leader"
+- **Risk**: Execution risk in successfully pivoting business models while maintaining core EV operations. This transition requires significant capital allocation, new expertise, and may dilute focus from proven revenue streams.
+
+### 2. **Market Risk: Competitive Pressure in EV Space**
+- **Category**: Market
+- **Evidence**: Implied by the need to transition beyond pure EV manufacturing
+- **Risk**: Intensifying competition from traditional automakers and new EV entrants may be pressuring Tesla's market share and margins in its core business, forcing diversification into unproven areas.
+
+### 3. **Financial Risk: Capital Allocation Uncertainty**
+- **Category**: Financial
+- **Evidence**: The transition to AI and robotics requires substantial R&D investment
+- **Risk**: Significant capital requirements for AI/robotics development may strain cash flows and delay profitability, especially if EV revenues decline during the transition period.
+
+### 4. **Operational Risk: Technology Integration Challenges**
+- **Category**: Operational
+- **Evidence**: Moving into AI and robotics represents a fundamental shift in core competencies
+- **Risk**: Tesla may face technical hurdles in developing and integrating AI/robotics technologies, potentially leading to delays, cost overruns, or failed product launches.
+
+### 5. **Market Risk: Regulatory and Adoption Uncertainty**
+- **Category**: Market
+- **Evidence**: AI and robotics face significant regulatory scrutiny
+- **Risk**: Uncertain regulatory environment for autonomous vehicles and robotics could delay market entry or limit addressable markets, impacting the success of Tesla's strategic pivot.
+
+**Investment Implication**: Tesla faces a high-risk, high-reward scenario where successful execution of its AI/robotics strategy could drive significant growth, but failure could result in loss of market leadership in EVs without compensating gains in new markets.

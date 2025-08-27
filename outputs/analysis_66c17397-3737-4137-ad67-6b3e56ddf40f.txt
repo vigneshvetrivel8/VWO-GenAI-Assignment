@@ -1,0 +1,43 @@
+Based on the comprehensive analysis of Tesla's financial document, here are the top 5 critical risks investors should be aware of:
+
+**FINANCIAL RISKS - VERY HIGH SEVERITY**
+
+1. **Cash Flow Deterioration Risk (VERY HIGH)**
+   - Dramatic decline in free cash flow generation capability
+   - Operating cash flow under pressure from margin compression
+   - Capital allocation challenges with heavy investments in unproven technologies
+   - Risk of burning through cash reserves if operational performance doesn't improve
+
+2. **Profitability Sustainability Risk (HIGH)**
+   - Heavy dependence on regulatory credit revenue which declined 51% YoY (from $890M to $439M)
+   - Core automotive margins under pressure from pricing competition
+   - Uncertainty about maintaining profitability without regulatory credits
+
+**MARKET RISKS - HIGH SEVERITY**
+
+3. **Competitive Market Position Risk (HIGH)**
+   - Declining market share evidenced by delivery reduction amid growing EV market
+   - Increased competition from traditional automakers and new EV entrants
+   - Price pressure affecting Average Selling Price (ASP) and margins
+   - Risk of losing first-mover advantage in premium EV segment
+
+4. **Macroeconomic and Regulatory Risk (HIGH)**
+   - Company explicitly cites "sustained uncertain macroeconomic environment"
+   - Shifting tariffs and unclear fiscal policy impacts
+   - Interest rate sensitivity affecting vehicle financing and demand
+   - Uncertain regulatory environment for autonomous vehicles
+   - Regulatory approval risks for robotaxi and autonomous services
+
+**OPERATIONAL RISKS - VERY HIGH SEVERITY**
+
+5. **Strategic Execution Risk (VERY HIGH)**
+   - Massive strategic pivot from EV manufacturing to AI/robotics/autonomous services
+   - Robotaxi service launched but limited in scope with safety rider requirement
+   - Risk of failing to execute on multiple fronts simultaneously
+   - Heavy investment in unproven autonomous technology with camera-only approach
+   - Timeline risk for Cybercab (2026) and other new products
+   - Market acceptance risk for autonomous services facing regulatory and consumer hurdles
+
+**RISK MITIGATION FACTORS:**
+- Strong balance sheet with $36.8B in cash and investments provides financial cushion
+- Energy business showing growth
